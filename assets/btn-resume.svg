@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="74" viewBox="0 0 286 74" role="img" fill="none">
+<defs></defs>
+<rect width="286" height="74" rx="16" fill="#0b1224"/>
+<rect x="1" y="1" width="284" height="72" rx="15" stroke="#a78bfa" stroke-opacity="0.55"/>
+<g transform="translate(22 21)" stroke="#a78bfa" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h14l8 8v20H5z"/><path d="M19 2v8h8M10 17h12M10 22h12"/></g>
+<text x="68" y="34" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#f1f5f9">Résumé</text>
+<text x="68" y="54" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#9fb0c8">VLSI · PDF</text>
+<text x="264" y="43" text-anchor="end" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#a78bfa">→</text>
+</svg>

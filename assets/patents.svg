@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" fill="none">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1224"/><stop offset="1" stop-color="#111c38"/></linearGradient></defs>
+<rect width="1200" height="250" rx="20" fill="url(#bg)"/>
+<rect x="0.5" y="0.5" width="1199" height="249" rx="20" stroke="#1e2b4a"/>
+<rect x="24" y="24" width="564" height="202" rx="16" fill="#081022" stroke="#f472b6" stroke-opacity="0.45"/>
+<g transform="translate(88 92)"><circle r="38" fill="#f472b6" fill-opacity="0.1" stroke="#f472b6" stroke-width="2" stroke-dasharray="4 4"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></circle><circle r="27" fill="#f472b6" fill-opacity="0.15" stroke="#f472b6" stroke-opacity="0.8"/><text y="6" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#f472b6">IN</text></g>
+<text x="148" y="66" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" font-weight="700" fill="#f472b6" letter-spacing="2">PATENT PUBLISHED · 12 JUN 2026</text>
+<text x="148" y="96" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="21" font-weight="700" fill="#f1f5f9">IN202641051215 A1</text>
+<text x="148" y="130" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#9fb0c8">Non-invasive blood group prediction using</text>
+<text x="148" y="152" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#9fb0c8">fingerprint analysis and adaptive deep learning</text>
+<text x="148" y="205" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6b86">Indian Patent Office Journal 24/2026</text>
+<rect x="612" y="24" width="564" height="202" rx="16" fill="#081022" stroke="#34d399" stroke-opacity="0.45"/>
+<g transform="translate(676 92)"><circle r="38" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-width="2" stroke-dasharray="4 4"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></circle><circle r="27" fill="#34d399" fill-opacity="0.15" stroke="#34d399" stroke-opacity="0.8"/><text y="6" text-anchor="middle" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#34d399">IN</text></g>
+<text x="736" y="66" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" font-weight="700" fill="#34d399" letter-spacing="2">PATENT PUBLISHED · 12 JUN 2026</text>
+<text x="736" y="96" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="21" font-weight="700" fill="#f1f5f9">IN202641051218 A1</text>
+<text x="736" y="130" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#9fb0c8">IoT-enabled intelligent system for adaptive</text>
+<text x="736" y="152" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#9fb0c8">irrigation and rainwater harvesting using ML</text>
+<text x="736" y="205" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#5b6b86">Indian Patent Office Journal 24/2026</text>
+</svg>

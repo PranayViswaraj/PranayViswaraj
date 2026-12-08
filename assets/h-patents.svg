@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" fill="none">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="92" rx="14" fill="#070b17"/>
+<text x="6" y="40" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="15" font-weight="700" fill="#f472b6" letter-spacing="3">04</text>
+<text x="60" y="42" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#f1f5f9">Patents &amp; recognition</text>
+<text x="60" y="70" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#9fb0c8">Published inventions, national hackathons and leadership</text>
+<rect x="6" y="84" width="1188" height="2" fill="url(#l)"/>
+<rect x="6" y="84" width="80" height="2" fill="#ffffff" opacity="0.8"><animate attributeName="x" values="6;1100;6" dur="7s" repeatCount="indefinite"/></rect>
+</svg>

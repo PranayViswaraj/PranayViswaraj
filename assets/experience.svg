@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="552" viewBox="0 0 1200 552" role="img" fill="none">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1224"/><stop offset="1" stop-color="#111c38"/></linearGradient></defs>
+<rect width="1200" height="552" rx="20" fill="url(#bg)"/>
+<rect x="0.5" y="0.5" width="1199" height="551" rx="20" stroke="#1e2b4a"/>
+<rect x="74" y="44" width="2" height="464" fill="#1e2b4a"/>
+<circle cx="75" cy="60" r="10" fill="#34d399" fill-opacity="0.3"><animate attributeName="r" values="9;17;9" dur="2s" repeatCount="indefinite"/><animate attributeName="fill-opacity" values="0.45;0;0.45" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="75" cy="60" r="8" fill="#070b17" stroke="#34d399" stroke-width="3"/>
+<text x="110" y="62" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#f1f5f9">Embedded Engineer Intern</text>
+<text x="110" y="86" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#34d399">Tivor · Chennai<tspan fill="#5b6b86" font-weight="400">   ·   Sep 2026 — now</tspan></text>
+<text x="110" y="110" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#9fb0c8">End-of-line test platform for automotive electronics: CAN / CAN FD, LIN, SCPI, GigE vision.</text>
+<text x="110" y="130" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#9fb0c8">Hardware abstraction layer with runtime driver binding, live on a production line.</text>
+<rect x="1009" y="46" width="151" height="34" rx="17" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.5"/>
+<text x="1084" y="68" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13.5" font-weight="700" fill="#34d399">LIVE ON THE LINE</text>
+<circle cx="75" cy="188" r="8" fill="#070b17" stroke="#f472b6" stroke-width="3"/>
+<text x="110" y="190" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#f1f5f9">Embedded &amp; Software Engineer Intern</text>
+<text x="110" y="214" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f472b6">Rela Hospitals<tspan fill="#5b6b86" font-weight="400">   ·   Feb — Apr 2026</tspan></text>
+<text x="110" y="238" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#9fb0c8">ESP32-based, non-invasive blood-group prediction from fingerprints, tested against clinical</text>
+<text x="110" y="258" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#9fb0c8">requirements.</text>
+<rect x="1050" y="174" width="110" height="34" rx="17" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.5"/>
+<text x="1105" y="196" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13.5" font-weight="700" fill="#f472b6">94% · &lt; 5 s</text>
+<circle cx="75" cy="316" r="8" fill="#070b17" stroke="#fbbf24" stroke-width="3"/>
+<text x="110" y="318" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#f1f5f9">Industrial IoT Project Intern</text>
+<text x="110" y="342" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#fbbf24">Ashok Leyland<tspan fill="#5b6b86" font-weight="400">   ·   Nov 2025 — Apr 2026</tspan></text>
+<text x="110" y="366" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#9fb0c8">ESP32 → MQTT battery and GPS monitoring across a forklift fleet with predictive alerts.</text>
+<rect x="902" y="302" width="258" height="34" rx="17" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24" stroke-opacity="0.5"/>
+<text x="1031" y="324" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13.5" font-weight="700" fill="#fbbf24">30+ forklifts · −40% downtime</text>
+<circle cx="75" cy="444" r="8" fill="#070b17" stroke="#a78bfa" stroke-width="3"/>
+<text x="110" y="446" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#f1f5f9">RAG &amp; Application Development Intern</text>
+<text x="110" y="470" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#a78bfa">Playful Python<tspan fill="#5b6b86" font-weight="400">   ·   Dec 2024 — Jan 2025</tspan></text>
+<text x="110" y="494" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#9fb0c8">Production retrieval-augmented assistant over a large document base with chunk-aware indexing and</text>
+<text x="110" y="514" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#9fb0c8">query rewriting.</text>
+<rect x="910" y="430" width="250" height="34" rx="17" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.5"/>
+<text x="1035" y="452" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13.5" font-weight="700" fill="#a78bfa">1,000+ docs · +35% precision</text>
+</svg>

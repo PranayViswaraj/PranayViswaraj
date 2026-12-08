@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="372" viewBox="0 0 590 372" role="img" fill="none">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1224"/><stop offset="1" stop-color="#111c38"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.9"/><stop offset="0.5" stop-color="#fbbf24" stop-opacity="0.15"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0.5"/></linearGradient><radialGradient id="hl" cx="1" cy="0" r="0.9"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.22"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#fbbf24" stroke-opacity="0.05" stroke-width="1"/></pattern></defs>
+<rect width="590" height="372" rx="20" fill="url(#bg)"/>
+<rect width="590" height="372" rx="20" fill="url(#g)"/>
+<rect width="590" height="372" rx="20" fill="url(#hl)"/>
+<path d="M360 28 H421 L435 10 H485 L499 28 H557 L571 28 H575" stroke="#fbbf24" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round"/><circle cx="575" cy="28" r="3.5" fill="#fbbf24" fill-opacity="0.35"/><path d="M360 28 H421 L435 10 H485 L499 28 H557 L571 28 H575" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="16 600" stroke-dashoffset="0" opacity="0.9"><animate attributeName="stroke-dashoffset" from="616" to="0" dur="3.0s" repeatCount="indefinite"/></path><path d="M360 43 H431 L445 43 H487 L501 61 H531" stroke="#fbbf24" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round"/><circle cx="531" cy="61" r="3.5" fill="#fbbf24" fill-opacity="0.35"/><path d="M360 43 H431 L445 43 H487 L501 61 H531" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="16 600" stroke-dashoffset="0" opacity="0.9"><animate attributeName="stroke-dashoffset" from="616" to="0" dur="4.5s" repeatCount="indefinite"/></path><path d="M360 58 H440 L454 40 H526 L540 40 H570" stroke="#fbbf24" stroke-opacity="0.18" stroke-width="2" stroke-linecap="round"/><circle cx="570" cy="40" r="3.5" fill="#fbbf24" fill-opacity="0.35"/><path d="M360 58 H440 L454 40 H526 L540 40 H570" stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="16 600" stroke-dashoffset="0" opacity="0.9"><animate attributeName="stroke-dashoffset" from="616" to="0" dur="3.9s" repeatCount="indefinite"/></path>
+<rect x="1" y="1" width="588" height="370" rx="19" stroke="url(#edge)" stroke-width="1.5"/>
+<rect x="28" y="28" width="52" height="52" rx="14" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24" stroke-opacity="0.5"/>
+<g transform="translate(38 38)" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 18l26-10-9 18-4-7-13-1z"/><path d="M16 19l4-4"/></g>
+<text x="96" y="48" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" font-weight="700" fill="#fbbf24" letter-spacing="2">AVIONICS · FINAL-YEAR PROJECT</text>
+<text x="96" y="76" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#f1f5f9">ARINC 429 Controller</text>
+<text x="28" y="112" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#9fb0c8">Health-aware TX, RX and controller RTL for the ARINC 429 avionics</text>
+<text x="28" y="134" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#9fb0c8">bus (32-bit words, odd parity, 100 kbps) with 2-FF synchronizers</text>
+<text x="28" y="156" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#9fb0c8">and mid-bit sampling.</text>
+<rect x="28" y="170" width="260" height="64" rx="12" fill="#081022" stroke="#1e2b4a"/>
+<text x="44" y="204" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#fbbf24">271 / 271</text>
+<text x="44" y="223" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9fb0c8">self-checking tests pass</text>
+<rect x="300" y="170" width="260" height="64" rx="12" fill="#081022" stroke="#1e2b4a"/>
+<text x="316" y="204" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#fbbf24">100%</text>
+<text x="316" y="223" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9fb0c8">single-bit parity errors caught</text>
+<rect x="28" y="246" width="260" height="64" rx="12" fill="#081022" stroke="#1e2b4a"/>
+<text x="44" y="280" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#fbbf24">100 kbps</text>
+<text x="44" y="299" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9fb0c8">fault-injection campaign</text>
+<rect x="300" y="246" width="260" height="64" rx="12" fill="#081022" stroke="#1e2b4a"/>
+<text x="316" y="280" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#fbbf24">ML-ready</text>
+<text x="316" y="299" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9fb0c8">link-health data for phase 2</text>
+<rect x="28" y="326" width="70" height="26" rx="13" fill="#fbbf24" fill-opacity="0.1" stroke="#fbbf24" stroke-opacity="0.35"/>
+<text x="63" y="344" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#f1f5f9">Verilog</text>
+<rect x="105.80000000000001" y="326" width="62" height="26" rx="13" fill="#fbbf24" fill-opacity="0.1" stroke="#fbbf24" stroke-opacity="0.35"/>
+<text x="137" y="344" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#f1f5f9">Icarus</text>
+<rect x="176.20000000000002" y="326" width="129" height="26" rx="13" fill="#fbbf24" fill-opacity="0.1" stroke="#fbbf24" stroke-opacity="0.35"/>
+<text x="241" y="344" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#f1f5f9">fault injection</text>
+<rect x="313.20000000000005" y="326" width="62" height="26" rx="13" fill="#fbbf24" fill-opacity="0.1" stroke="#fbbf24" stroke-opacity="0.35"/>
+<text x="344" y="344" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" fill="#f1f5f9">Python</text>
+<text x="562" y="344" text-anchor="end" font-family="'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#fbbf24">View repo →</text>
+</svg>
