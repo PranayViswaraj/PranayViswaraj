@@ -1,131 +1,215 @@
-<div align="center">
+<!-- Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0e7490&height=210&section=header&text=Pranay%20V&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=RTL%20Design%20%26%20Verification%20%C2%B7%20Embedded%20Systems%20%C2%B7%20Edge%20AI&descSize=18&descAlignY=58&animation=fadeIn" alt="Pranay V — RTL Design & Verification · Embedded Systems · Edge AI" width="100%" />
+</p>
 
-# Pranay V
+<p align="center">
+  <a href="https://pranayviswaraj.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=720&lines=I+design+and+verify+digital+hardware.;Chiplet+links+%C2%B7+GPU+compute+units+%C2%B7+caches;From+spec+%E2%86%92+RTL+%E2%86%92+UVM+%E2%86%92+formal+%E2%86%92+silicon;Embedded+systems+and+Edge+AI+that+ship." alt="I design and verify digital hardware." />
+  </a>
+</p>
 
-**Embedded Systems · VLSI Design & Verification · Edge AI**
+<p align="center">
+  <a href="https://pranayviswaraj.github.io"><img src="https://img.shields.io/badge/Portfolio-pranayviswaraj.github.io-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/pranayviswaraju/"><img src="https://img.shields.io/badge/LinkedIn-pranayviswaraju-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://pranayviswaraj.github.io/Pranay_V_Resume_VLSI.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-1e3a8a?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Résumé" /></a>
+  <a href="mailto:vpranay2005@gmail.com"><img src="https://img.shields.io/badge/Email-vpranay2005%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-Final-year B.E. Electronics & Communication Engineering (VLSI Honors) at Sri Venkateswara College of Engineering, Chennai.
-I build connected hardware end to end and design and verify digital hardware in Verilog.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-pranayviswaraj.github.io-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pranayviswaraj.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pranayviswaraju-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranayviswaraju/)
-[![Email](https://img.shields.io/badge/Email-vpranay2005%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vpranay2005@gmail.com)
-
-</div>
-
----
-
-## About me
-
-- 🔧 **Now:** Embedded Engineer Intern at **Tivor**, building end-of-line test software for automotive electronics (CAN / CAN FD, LIN, SCPI, GigE vision).
-- 🧠 **Focus:** RTL design and verification, embedded and IoT systems, and on-device machine learning.
-- 📜 **Two published Indian patent applications** (Patent Office Journal 24/2026).
-- 🏆 **Hackathons:** Smart India Hackathon 2025 national finalist, K-Hacks (CEG) Special Track winner, plus 10+ hackathon wins and top finishes.
-- 🎯 **Looking for:** full-time roles in RTL design, design verification, FPGA prototyping and embedded systems.
-
----
-
-## Experience
-
-| Role | Organization | Period | Highlights |
-|---|---|---|---|
-| **Embedded Engineer Intern** | Tivor, Chennai | Sep 2026 – Present | End-of-line functional test platform for automotive electronics; hardware abstraction layer with runtime driver binding across CAN, DAQ, SCPI and GigE devices; proof of concept on a live production line |
-| **Embedded & Software Engineer Intern** | Rela Hospitals, Chennai | Feb 2026 – Apr 2026 | Non-invasive blood group prediction from fingerprints on ESP32 hardware: **94% accuracy, under 5 s**; tested against clinical requirements |
-| **Industrial IoT Project Intern** | Ashok Leyland, Chennai | Nov 2025 – Apr 2026 | ESP32 → MQTT battery and GPS monitoring for **30+ forklifts**: **−60%** manual inspection, **−40%** unplanned downtime, **+20%** battery life |
-| **RAG & Application Development Intern** | Playful Python, Chennai | Dec 2024 – Jan 2025 | Production RAG assistant over **1,000+ documents**; **+35%** retrieval precision with chunk-aware indexing and query rewriting |
+<p align="center">
+  <img src="https://img.shields.io/badge/B.E.%20ECE%20(VLSI%20Honors)-CGPA%209.06-0f172a?style=flat-square" alt="B.E. ECE, VLSI Honors, CGPA 9.06" />
+  <img src="https://img.shields.io/badge/Patents-2%20published-0e7490?style=flat-square" alt="2 published patents" />
+  <img src="https://img.shields.io/badge/Internships-4-1e3a8a?style=flat-square" alt="4 internships" />
+  <img src="https://img.shields.io/badge/SIH%202025-National%20finalist-7c3aed?style=flat-square" alt="Smart India Hackathon 2025 national finalist" />
+  <img src="https://img.shields.io/badge/Hackathons-10%2B%20wins%20%26%20top%20finishes-b45309?style=flat-square" alt="10+ hackathon wins and top finishes" />
+</p>
 
 ---
 
-## Featured projects
+## 👋 Hi, I'm Pranay
 
-### VLSI design & verification
+I'm a final-year **Electronics & Communication Engineering (VLSI Honors)** student at Sri Venkateswara College of Engineering, Chennai. I take digital hardware through the whole front end: **specification → microarchitecture → RTL → constrained-random and formal verification → lint → synthesis**. Every result below is measured and reproducible from the repo.
 
-| Project | What it is | Key results |
+Outside silicon I build **embedded and IoT systems that run in the real world**: automotive end-of-line testers, a forklift fleet monitor and a medical fingerprint device. Two of them led to **published patents**.
+
+```yaml
+now:        Embedded Engineer Intern @ Tivor — end-of-line test software for automotive electronics
+focus:      [RTL design, design verification, FPGA prototyping, embedded systems]
+looking_for: full-time roles in RTL design · design verification · FPGA · embedded (2027)
+based_in:   Chennai, India
+```
+
+---
+
+## 🔬 Flagship silicon projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [🔗 D2D-Link](https://github.com/PranayViswaraj/D2D-Link)
+**UCIe-inspired chiplet die-to-die link controller** carrying AXI4 traffic between two dies over a narrow, lossy link.
+
+- 128-bit flits · **CRC-16** · **Go-Back-N** retry · credit flow control · link training · **3 async clock domains**
+- **44/44** regression jobs · **5,108** AXI transactions, **0** lost or corrupted
+- **3,604** injected faults, all recovered · **233/233** coverage bins (100%)
+- **4 unbounded formal proofs** (SymbiYosys) · Verilator `-Wall` clean · synthesized to **SKY130**
+
+`SystemVerilog` `pyuvm` `cocotb` `SymbiYosys` `Yosys` `SKY130`
+
+</td>
+<td width="50%" valign="top">
+
+### [🧮 SIMT GPU Compute Unit](https://github.com/PranayViswaraj/simt-gpu-core)
+**Synthesizable 16-lane SIMT GPU compute unit** with a bit-exact Python golden model, an assembler and an RTL performance study.
+
+- Up to 8 wavefronts · LRR / GTO scheduler · 4-bank VRF · FP32 pipelines · divergence stack
+- **18,098/18,098** FP32 vectors bit-exact · **200/200** random seeds pass
+- **7.6×** IPC from latency hiding · bank-conflict fix **1.74×** faster
+- **99.4%** functional coverage · 0 assertion failures
+
+`SystemVerilog` `Python` `Icarus Verilog` `computer architecture`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🗃️ Adaptive Cache Controller](https://github.com/PranayViswaraj/Mini-Project---Cache-Memory-Management)
+**32-bit, 1–16 KB, 2/4-way cache** with Random, LRU and Pseudo-LRU replacement and a **set-dueling runtime policy selector**.
+
+- **218/218** regression tests · **~3.7 M** requests checked against a Python reference model
+- Lint-clean across **6 configurations**
+- Nangate 45 nm: **+0.43%** area for up to **−38.7%** stall cycles vs LRU
+
+`Verilog` `Python` `Verilator` `Yosys + ABC`
+
+</td>
+<td width="50%" valign="top">
+
+### [✈️ ARINC 429 Health-Aware Controller](https://github.com/PranayViswaraj/ARINC429)
+**Avionics data-bus TX, RX and controller RTL** (32-bit words, odd parity, 100 kbps) with 2-FF synchronizers and mid-bit sampling. *Final-year project.*
+
+- **271/271** self-checking tests
+- Fault-injection campaign: **100%** single-bit parity error detection
+- Fault data feeds ML-based link-health classification (next phase)
+
+`Verilog` `Icarus Verilog` `Python`
+
+</td>
+</tr>
+</table>
+
+> **Also:** *Gesture-to-Speech on FPGA*, an FSM-based RTL design closed at **200 MHz** in Cadence Genus (critical path < 2 ns, < 25 mW) and validated on an Altera FPGA.
+
+---
+
+## 🛠️ Beyond silicon: systems that ship
+
+| Project | What it does | Proof |
 |---|---|---|
-| [**Adaptive Reconfigurable Cache Controller**](https://github.com/PranayViswaraj/Mini-Project---Cache-Memory-Management) | 32-bit, 1–16 KB, 2/4-way write-through cache in Verilog with Random, LRU and Pseudo-LRU replacement and a set-dueling runtime policy selector | **218/218** regression tests vs a Python reference model (~3.7 M requests); **+0.43%** area; up to **−38.7%** stall cycles vs LRU (Yosys + Nangate 45 nm) |
-| [**ARINC 429 Health-Aware Controller**](https://github.com/PranayViswaraj/ARINC429) | Transmitter, receiver and controller RTL for the ARINC 429 avionics bus, with a fault-injection testbench (final-year project) | **271/271** tests; **100%** single-bit parity error detection |
-| **Gesture-to-Speech on FPGA** | FSM-based RTL turning flex-sensor and MPU6050 data into speech | **200 MHz** in Cadence Genus, critical path **< 2 ns**, power **< 25 mW**; validated on an Altera FPGA |
+| [**SDEW manuf AI**](https://github.com/PranayViswaraj/SDEW-manuf-AI) | From a turned-part drawing to a machined part on a **FANUC 0i-TF lathe**: AI drawing reading, a G-code generator, a 3D machining simulator and engineer, programmer and operator checks | Live web app · real machine link |
+| [**Restock**](https://github.com/PranayViswaraj/restock) | Trust layer for agentic commerce: the AI proposes purchases, **deterministic code guards the money**, PayPal pays the supplier | PayPal AI Hackathon |
+| [**PROTECT-R**](https://github.com/PranayViswaraj/ProtectR-Intelligent-Safety-and-Emergency-Response-System) | Offline women-safety wearable on ESP32-S3 with 3 on-device models (TinyML audio, CNN gesture, LSTM motion), GSM, GPS, LoRa and a custom KiCad PCB | **96%** accuracy · Top 10 PEC Hacks 4.0 |
+| **B-Logic** · 📜 *patent* | Non-invasive blood-group prediction from fingerprints (ensemble CNNs, ESP32 capture unit) | **94%** accuracy, < 5 s |
+| **AgroSmart** · 📜 *patent* | ESP32 → MQTT → Flask → React precision agriculture: sensor rover, ML drip irrigation, rainwater harvesting | **92%** yield forecast · **−30%** water |
+| [**RecoverAI**](https://github.com/PranayViswaraj/RecoverAI) | Payment-recovery agent: ranks failed payments and picks an intervention through auditable guardrails | Next.js · FastAPI |
+| [**AgriOS**](https://github.com/PranayViswaraj/AgriOS-Sample) | Crop-health platform: disease and pest detection, risk alerts, GIS hotspots, multilingual advisories | Team project |
 
-### Embedded systems & IoT
-
-| Project | What it is | Key results |
-|---|---|---|
-| **AgroSmart** · *patent published* | ESP32 → MQTT → Flask → MongoDB → React precision-agriculture platform with a sensor rover, ML-driven drip irrigation and rainwater harvesting | **92%** oilseed yield-forecast accuracy; **−30%** water use |
-| [**PROTECT-R: AI-Powered Offline Women Safety Wearable**](https://github.com/PranayViswaraj/ProtectR-Intelligent-Safety-and-Emergency-Response-System) | ESP32-S3 wearable running three on-device models (TinyML audio, CNN gesture, LSTM motion), with GSM, GPS and LoRa 433 MHz alerting, MongoDB telemetry and a custom KiCad PCB | **96%** model accuracy; zero cloud dependency; Top 10 at PEC Hacks 4.0 |
-| **Forklift Fleet Monitoring** (Ashok Leyland) | Battery health, charge cycles and GPS across a forklift fleet with predictive alerts | 30+ forklifts; −40% downtime |
-| **End-of-Line Test Platform** (Tivor) | Configurable automotive ECU test platform with a hardware abstraction layer | In progress |
-
-### AI, ML & software
-
-| Project | What it is | Key results |
-|---|---|---|
-| **B-Logic** · *patent published* | Blood group prediction from fingerprints with a MobileNet / EfficientNet-B0 / ResNet-50 ensemble, ESP32 capture unit, Flask and React | **94%** accuracy, all 8 ABO/Rh groups |
-| [**RecoverAI**](https://github.com/PranayViswaraj/RecoverAI) | AI agent that ranks failed payments by expected recovery, picks an intervention and passes it through guardrails | Next.js, FastAPI, OpenAI, Razorpay (test mode) |
-| **RAG Knowledge Assistant** (Playful Python) | Retrieval-augmented generation over large document collections | +35% retrieval precision |
-| [**AgriOS (GIS & field data)**](https://github.com/PranayViswaraj/AgriOS-Sample) | FastAPI services for farm registration, field observations, pest traps and hotspot mapping | Team project |
-
-➡️ Full case studies with diagrams and results: **[pranayviswaraj.github.io/projects](https://pranayviswaraj.github.io/projects/)**
+➡️ **Full case studies with diagrams:** [pranayviswaraj.github.io/projects](https://pranayviswaraj.github.io/projects/)
 
 ---
 
-## Patents & research
+## 💼 Experience
 
-- **A Non-Invasive Biometric System for Blood Group Prediction Using Fingerprint Analysis and Adaptive Deep Learning**: IN202641051215 A1, published 12 Jun 2026
-- **An IoT-Enabled Intelligent System for Adaptive Irrigation and Rainwater Harvesting Using Machine Learning**: IN202641051218 A1, published 12 Jun 2026
+| | Role | Where | When | Impact |
+|:-:|---|---|---|---|
+| 🟢 | **Embedded Engineer Intern** | Tivor, Chennai | Sep 2026 – now | End-of-line test platform for automotive electronics (CAN / CAN FD, LIN, SCPI, GigE vision); hardware abstraction layer with runtime driver binding; running on a live production line |
+| ⚪ | **Embedded & Software Engineer Intern** | Rela Hospitals | Feb – Apr 2026 | ESP32 non-invasive blood-group prediction: **94%** accuracy in **< 5 s**, tested against clinical requirements |
+| ⚪ | **Industrial IoT Project Intern** | Ashok Leyland | Nov 2025 – Apr 2026 | ESP32 → MQTT battery and GPS monitoring for **30+ forklifts**: **−60%** manual inspection, **−40%** unplanned downtime |
+| ⚪ | **RAG & Application Development Intern** | Playful Python | Dec 2024 – Jan 2025 | Production RAG over **1,000+ documents**: **+35%** retrieval precision |
+
+---
+
+## 📜 Patents & research
+
+- **A Non-Invasive Biometric System for Blood Group Prediction Using Fingerprint Analysis and Adaptive Deep Learning**: IN202641051215 A1 · published 12 Jun 2026
+- **An IoT-Enabled Intelligent System for Adaptive Irrigation and Rainwater Harvesting Using Machine Learning**: IN202641051218 A1 · published 12 Jun 2026
 - **Smart-Wear: IoT-Enabled AI Healthcare System for Women and Geriatric Care**: published
-- Paper presentations: [AI-powered health bands, energy management, 5G to 6G, radar and sonar signal processing](https://github.com/PranayViswaraj/papers_presented)
+- 🎤 [Paper presentations](https://github.com/PranayViswaraj/papers_presented): AI health bands, energy management, 5G → 6G, radar and sonar signal processing
 
 ---
 
-## Tech stack
+## 🧰 Tech stack
 
-**VLSI & digital design**
-![Verilog](https://img.shields.io/badge/Verilog-HDL-222?style=flat-square)
-![Cadence Genus](https://img.shields.io/badge/Cadence-Genus-222?style=flat-square)
-![Quartus Prime](https://img.shields.io/badge/Intel-Quartus%20Prime-0071c5?style=flat-square&logo=intel&logoColor=white)
-![ModelSim](https://img.shields.io/badge/ModelSim-simulation-222?style=flat-square)
-![Icarus Verilog](https://img.shields.io/badge/Icarus-Verilog-222?style=flat-square)
-![Verilator](https://img.shields.io/badge/Verilator-lint-222?style=flat-square)
-![Yosys](https://img.shields.io/badge/Yosys-synthesis-222?style=flat-square)
+**Design & verification**
+<br/>
+<img src="https://img.shields.io/badge/SystemVerilog-3461C4?style=for-the-badge" alt="SystemVerilog" />
+<img src="https://img.shields.io/badge/Verilog-1e3a8a?style=for-the-badge" alt="Verilog" />
+<img src="https://img.shields.io/badge/UVM%20%2F%20pyuvm-0e7490?style=for-the-badge" alt="UVM / pyuvm" />
+<img src="https://img.shields.io/badge/cocotb-0f766e?style=for-the-badge" alt="cocotb" />
+<img src="https://img.shields.io/badge/SymbiYosys%20(formal)-6d28d9?style=for-the-badge" alt="SymbiYosys" />
+<img src="https://img.shields.io/badge/Verilator-334155?style=for-the-badge" alt="Verilator" />
+<img src="https://img.shields.io/badge/Icarus%20Verilog-334155?style=for-the-badge" alt="Icarus Verilog" />
 
-**Embedded & protocols**
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Embedded C](https://img.shields.io/badge/Embedded-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![CAN](https://img.shields.io/badge/CAN%20%2F%20CAN%20FD-LIN-555?style=flat-square)
-![I2C SPI UART](https://img.shields.io/badge/I2C%20·%20SPI%20·%20UART-555?style=flat-square)
-![LoRa](https://img.shields.io/badge/LoRa-GSM%20·%20GPS-555?style=flat-square)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
+**Synthesis & implementation**
+<br/>
+<img src="https://img.shields.io/badge/Cadence%20Genus-b91c1c?style=for-the-badge" alt="Cadence Genus" />
+<img src="https://img.shields.io/badge/Yosys%20%2B%20ABC-334155?style=for-the-badge" alt="Yosys + ABC" />
+<img src="https://img.shields.io/badge/SKY130%20%C2%B7%20Nangate45-475569?style=for-the-badge" alt="SKY130, Nangate 45" />
+<img src="https://img.shields.io/badge/Quartus%20Prime-0071c5?style=for-the-badge&logo=intel&logoColor=white" alt="Quartus Prime" />
+<img src="https://img.shields.io/badge/ModelSim-334155?style=for-the-badge" alt="ModelSim" />
 
-**AI / ML & software**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TensorFlow Lite](https://img.shields.io/badge/TinyML-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flask](https://img.shields.io/badge/Flask-000?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Embedded, protocols & hardware**
+<br/>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+<img src="https://img.shields.io/badge/Embedded%20C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="Embedded C" />
+<img src="https://img.shields.io/badge/CAN%20%C2%B7%20CAN%20FD%20%C2%B7%20LIN-475569?style=for-the-badge" alt="CAN, CAN FD, LIN" />
+<img src="https://img.shields.io/badge/I2C%20%C2%B7%20SPI%20%C2%B7%20UART%20%C2%B7%20AXI4-475569?style=for-the-badge" alt="I2C, SPI, UART, AXI4" />
+<img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT" />
+<img src="https://img.shields.io/badge/LoRa%20%C2%B7%20GSM%20%C2%B7%20GPS-475569?style=for-the-badge" alt="LoRa, GSM, GPS" />
+<img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
 
----
-
-## Achievements & leadership
-
-- **National-level results:** Smart India Hackathon 2025 (AICTE), national finalist · K-Hacks 2025 (CEG, Anna University), Special Track winner · PEC Hacks 4.0, Top 10 · IETE Convention, finalist
-- **Hackathon wins & top finishes (10+):** Hack-Erupt 2026 · Hack-Infinity 2025 · Make-a-thon 2025 · Hack-Elite 2024 · Elite-Com · Startup Surge
-- **Leadership:** Joint Secretary, ECE Association, SVCE · Web Developer, Science Club, SVCE
-
-## Certifications
-
-VLSI Digital Design: Chip Design and Verilog Programming (Infosys Springboard) · Application-Driven Electronics & Embedded Technology with IoT (IITM Pravartak) · Oracle Agentic AI Foundations (Oracle University) · GenAI, LLMs, AI Agents & RAG (Yuva AI, MeitY) · Concepts of Cybersecurity (Microsoft) · Getting Started with Docker (Simplilearn)
+**Software & AI**
+<br/>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,c,cpp,linux,git,docker,react,ts,fastapi,flask,mongodb,firebase,tensorflow&perline=13" alt="Python, C, C++, Linux, Git, Docker, React, TypeScript, FastAPI, Flask, MongoDB, Firebase, TensorFlow" /></a>
 
 ---
 
-<div align="center">
+<details>
+<summary><b>🏆 Achievements & leadership</b></summary>
+<br/>
 
-**Open to full-time opportunities in VLSI, embedded systems and IoT.**
-[Portfolio](https://pranayviswaraj.github.io) · [LinkedIn](https://www.linkedin.com/in/pranayviswaraju/) · [Email](mailto:vpranay2005@gmail.com)
+- **Smart India Hackathon 2025 (AICTE):** national finalist
+- **K-Hacks 2025 (CEG, Anna University):** Special Track winner
+- **PEC Hacks 4.0:** Top 10 · **IETE Convention:** finalist
+- **10+ hackathon wins and top finishes:** Hack-Erupt 2026 · Hack-Infinity 2025 · Make-a-thon 2025 · Hack-Elite 2024 · Elite-Com · Startup Surge
+- **Joint Secretary, ECE Association, SVCE:** coordinated the department's technical events
+- **Web Developer, Science Club, SVCE**
 
-</div>
+</details>
+
+<details>
+<summary><b>🎓 Certifications</b></summary>
+<br/>
+
+- VLSI Digital Design: Chip Design and Verilog Programming (Infosys Springboard)
+- Application-Driven Electronics & Embedded Technology with IoT (IITM Pravartak)
+- Oracle Agentic AI Foundations (Oracle University)
+- GenAI, LLMs, AI Agents & RAG (Yuva AI, MeitY)
+- Concepts of Cybersecurity (Microsoft)
+- Getting Started with Docker (Simplilearn)
+- Embedded Systems & Machine Learning (RAIC, ECE Association)
+
+</details>
+
+---
+
+<p align="center">
+  <b>Open to full-time roles in RTL design, design verification, FPGA prototyping and embedded systems.</b><br/>
+  Let's talk: <a href="mailto:vpranay2005@gmail.com">vpranay2005@gmail.com</a> · <a href="https://www.linkedin.com/in/pranayviswaraju/">LinkedIn</a> · <a href="https://pranayviswaraj.github.io">Portfolio</a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,50:1e3a8a,100:0f172a&height=110&section=footer" alt="" width="100%" />
+</p>
