@@ -39,11 +39,11 @@ I design and verify digital hardware in SystemVerilog and build embedded and AI 
 ## Systems and applications
 
 | Project | What it is |
-| --- | --- | --- |
-| [SDEW manuf AI](https://github.com/PranayViswaraj/SDEW-manuf-AI) | Turned-part drawing to G-code to 3D machining simulation for a FANUC 0i-TF lathe. | Python, FastAPI, React |
-| [Restock](https://github.com/PranayViswaraj/restock) | Trust layer for agentic commerce: AI proposes purchases, deterministic code guards the money. | Python |
-| [PROTECT-R](https://github.com/PranayViswaraj/ProtectR-Intelligent-Safety-and-Emergency-Response-System) | Offline safety wearable on ESP32-S3 with TinyML audio, CNN gesture and LSTM motion models. | ESP32-S3, TinyML |
-| [RecoverAI](https://github.com/PranayViswaraj/RecoverAI) | Payment-recovery agent that ranks failed payments and acts through auditable guardrails. | Python |
+| --- | --- |
+| [SDEW manuf AI](https://github.com/PranayViswaraj/SDEW-manuf-AI) | Turned-part drawing to G-code to 3D machining simulation for a FANUC 0i-TF lathe. |
+| [Restock](https://github.com/PranayViswaraj/restock) | Trust layer for agentic commerce: AI proposes purchases, deterministic code guards the money. |
+| [PROTECT-R](https://github.com/PranayViswaraj/ProtectR-Intelligent-Safety-and-Emergency-Response-System) | Offline safety wearable on ESP32-S3 with TinyML audio, CNN gesture and LSTM motion models. |
+| [RecoverAI](https://github.com/PranayViswaraj/RecoverAI) | Payment-recovery agent that ranks failed payments and acts through auditable guardrails. |
 
 ---
 
