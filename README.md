@@ -1,60 +1,53 @@
-# Pranay V
+# Hi, I'm Pranay V 👋
 
-**Forward Deployed Engineer at Tivor**
-RTL design and verification · Embedded systems · Edge AI
+**Forward Deployed Engineer at Tivor** · RTL design & verification · Embedded systems · Edge AI
 
-ECE (VLSI Honors), SVCE Chennai · Chennai, India
+🎓 ECE (VLSI Honors), SVCE Chennai · 📍 Chennai, India
 
-[Portfolio](https://pranayviswaraj.github.io) · [LinkedIn](https://www.linkedin.com/in/pranayviswaraju/) · [Email](mailto:vpranay2005@gmail.com)
+[🌐 Portfolio](https://pranayviswaraj.github.io) · [💼 LinkedIn](https://www.linkedin.com/in/pranayviswaraju/) · [📧 Email](mailto:vpranay2005@gmail.com)
 
 ---
 
-I work where digital hardware meets the systems around it. My core is RTL design and verification in SystemVerilog; my practice is to make every result provable, with golden models, constrained-random regressions, formal proofs and fault injection. At Tivor I take that discipline into customer deployments of automotive test and embedded systems.
+## 🧭 About
 
-**Recognition**
+I build systems where hardware, software and AI meet, and I make every result provable. My foundation is RTL design in SystemVerilog, backed by golden models, constrained-random regressions, formal proofs and fault injection. At Tivor, I bring that same rigor to customer deployments of automotive test and embedded systems, and I apply it just as readily to industrial AI and agri-tech software.
 
-- Two patents published (Indian Patent Office Journal 24/2026)
-- Smart India Hackathon 2025, national finalist
-- More than ten hackathon wins
+## 🏆 Recognition
 
-## Silicon
+- 📜 Two patents published (Indian Patent Office Journal 24/2026)
+- 🥇 Smart India Hackathon 2025, national finalist
+- 🚀 10+ hackathon wins
 
-- **[D2D-Link](https://github.com/PranayViswaraj/D2D-Link)**
-  UCIe-inspired die-to-die link controller that carries AXI4 over a narrow, lossy link. CRC-16 flits, Go-Back-N retry, credit flow control, link training and three asynchronous clock domains. Verified with pyuvm and formal proofs, synthesized to SKY130.
-- **[SIMT GPU Core](https://github.com/PranayViswaraj/simt-gpu-core)**
-  Synthesizable 16-lane SIMT compute unit with up to eight wavefronts, LRR and GTO scheduling, a banked vector register file and FP32 pipelines, checked against a bit-exact golden model.
-- **[Adaptive Cache](https://github.com/PranayViswaraj/Mini-Project---Cache-Memory-Management)**
-  Configurable 1-16 KB, 2/4-way write-through cache with Random, LRU and Pseudo-LRU replacement and a runtime set-dueling policy selector.
-- **[ARINC 429 Controller](https://github.com/PranayViswaraj/ARINC429)**
-  Transmitter, receiver and controller RTL for the ARINC 429 avionics bus, with health monitoring and a fault-injection verification campaign.
+## ⭐ Featured Projects
 
-## Systems
+| Project | What it does | Highlights |
+| --- | --- | --- |
+| 🏭 **[SDEW: manuf AI](https://github.com/PranayViswaraj/SDEW-manuf-AI)** | Shop-floor software that takes a turned-part drawing to a checked FANUC 0i-TF G-code program and a machined part. | Fixed-rule code generation (the AI never writes G-code), 755 automated tests, 9 enforced safety rules, tamper-proof action log, first FOCAS send to a real 0i-TF |
+| 🧠 **[SIMT GPU Core](https://github.com/PranayViswaraj/simt-gpu-core)** | Synthesizable 16-lane SIMT compute unit in SystemVerilog with up to 8 wavefronts, LRR/GTO scheduling and FP32 pipelines. | Bit-exact Python golden model, assembler, 200/200 constrained-random seeds, RTL study of latency hiding, bank conflicts and branch divergence |
+| 🔗 **[D2D-Link](https://github.com/PranayViswaraj/D2D-Link)** | UCIe-inspired die-to-die controller carrying AXI4 over a narrow, lossy link. | CRC-16 flits, Go-Back-N retry, credit flow control, link training, 3 async clock domains, 44/44 pyuvm tests with 100% coverage, SymbiYosys proofs, SKY130 synthesis |
+| 🌾 **[AgroSmart (AgriOS)](https://github.com/PranayViswaraj/AgriOS-Sample)** | Crop-health platform that detects diseases and pests from images, trap data, weather and field history. | Risk alerts, IPDM guidance, multilingual advisories, GIS hotspots, expert validation and follow-up monitoring for farmers and extension officers |
 
-- **[SDEW manuf AI](https://github.com/PranayViswaraj/SDEW-manuf-AI)**
-  From a turned-part drawing to G-code to a 3D machining simulation for a FANUC 0i-TF lathe, with engineer, programmer and operator checks.
-- **[Restock](https://github.com/PranayViswaraj/restock)**
-  A trust layer for agentic commerce: AI proposes purchases, deterministic code guards the money.
-- **[PROTECT-R](https://github.com/PranayViswaraj/ProtectR-Intelligent-Safety-and-Emergency-Response-System)**
-  Offline safety wearable on an ESP32-S3 running TinyML audio, CNN gesture and LSTM motion models.
-- **[RecoverAI](https://github.com/PranayViswaraj/RecoverAI)**
-  Payment-recovery agent that ranks failed payments and acts only through auditable guardrails.
+## 🛠️ More Work
 
-## Experience
+- 🛒 **[Restock](https://github.com/PranayViswaraj/restock)**: a trust layer for agentic commerce. AI proposes purchases and deterministic code guards the money.
+- 💳 **[RecoverAI](https://github.com/PranayViswaraj/RecoverAI)**: payment-recovery agent that acts only through bounded, auditable workflows.
+- 🛡️ **[PROTECT-R](https://github.com/PranayViswaraj/ProtectR-Intelligent-Safety-and-Emergency-Response-System)**: offline safety wearable on ESP32-S3 with TinyML audio, CNN gesture and LSTM motion models.
+- ✈️ **[ARINC 429 Controller](https://github.com/PranayViswaraj/ARINC429)**: avionics bus RTL with a 270+ test fault-injection campaign.
+- ⚡ **[Adaptive Cache](https://github.com/PranayViswaraj/Mini-Project---Cache-Memory-Management)**: configurable 1-16 KB cache with Random, LRU and Pseudo-LRU replacement and a runtime policy selector.
 
-**Forward Deployed Engineer, Tivor** · 2026 to present
-End-of-line test platform for automotive electronics over CAN and CAN FD, LIN, SCPI and GigE vision.
+## 💼 Experience
 
-**Embedded and Software Engineer Intern, Rela Hospitals** · 2026
-ESP32-based, non-invasive blood-group prediction from fingerprints.
+- **Forward Deployed Engineer, Tivor** · 2026 to present
+  End-of-line test platform for automotive electronics over CAN/CAN FD, LIN, SCPI and GigE vision.
+- **Embedded & Software Engineer Intern, Rela Hospitals** · 2026
+  ESP32-based, non-invasive blood-group prediction from fingerprints.
+- **Industrial IoT Project Intern, Ashok Leyland** · 2025 to 2026
+  ESP32-to-MQTT battery and GPS monitoring across a forklift fleet.
+- **RAG & Application Development Intern, Playful Python** · 2024 to 2025
+  Retrieval-augmented assistant over a large document base.
 
-**Industrial IoT Project Intern, Ashok Leyland** · 2025 to 2026
-ESP32 to MQTT battery and GPS monitoring across a forklift fleet.
+## 🧰 Skills
 
-**RAG and Application Development Intern, Playful Python** · 2024 to 2025
-Retrieval-augmented assistant over a large document base.
+**Hardware:** SystemVerilog, Verilog, UVM, cocotb, SymbiYosys, Yosys, Verilator, Cadence Genus, Quartus, SKY130, ESP32, CAN, LIN, KiCad
 
-## Skills
-
-**Hardware** · SystemVerilog, Verilog, UVM, cocotb, SymbiYosys, Yosys, Verilator, Cadence Genus, Quartus, SKY130, ESP32, CAN, LIN, KiCad
-
-**Software** · Python, C, C++, Linux, Git, Docker, React, TypeScript, FastAPI, Flask, TensorFlow, MongoDB, Firebase
+**Software:** Python, C, C++, Linux, Git, Docker, React, TypeScript, FastAPI, Flask, TensorFlow, MongoDB, Firebase
