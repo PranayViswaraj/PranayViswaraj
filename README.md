@@ -158,7 +158,7 @@ Playful Python<br>
 ## Certifications
 
 <table>
-<tr><th width="42%" align="left">Certification</th><th width="40%" align="left">Issued by</th><th width="18%" align="left">Area</th></tr>
+<tr><th width="560" align="left">Certification</th><th width="330" align="left">Issued by</th><th width="210" align="left">Area</th></tr>
 <tr><td><b>Agentic AI Foundations</b></td><td>Oracle University</td><td>AI</td></tr>
 <tr><td><b>GenAI, LLMs, AI Agents, RAG and Prompt Engineering</b></td><td>Yuva AI, MeitY</td><td>AI</td></tr>
 <tr><td><b>VLSI Digital Design: Chip Design and Verilog Programming</b></td><td>Infosys Springboard</td><td>Silicon</td></tr>
