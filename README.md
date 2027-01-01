@@ -153,7 +153,7 @@ Playful Python<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/silicon-dark.svg"><img src="assets/silicon-light.svg" width="76" alt=""></picture><br>
 **Silicon**
 
-`SystemVerilog` `Verilog` `UVM` `cocotb` `SymbiYosys` `Yosys` `Verilator` `Cadence Genus` `Quartus` `SKY130`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-silicon-dark.svg"><img src="assets/tools-silicon-light.svg" width="100%" alt="SystemVerilog, Verilog, UVM, cocotb, SymbiYosys, Yosys, Verilator, Cadence Genus, Quartus, SKY130"></picture>
 
 </td>
 <td width="50%" valign="top">
@@ -161,7 +161,7 @@ Playful Python<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/embedded-dark.svg"><img src="assets/embedded-light.svg" width="76" alt=""></picture><br>
 **Embedded**
 
-`C` `C++` `ESP32` `CAN / CAN FD` `LIN` `I²C / SPI / UART` `MQTT` `LoRa` `KiCad`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-embedded-dark.svg"><img src="assets/tools-embedded-light.svg" width="100%" alt="C, C++, ESP32, CAN / CAN FD, LIN, I²C / SPI / UART, MQTT, LoRa, KiCad"></picture>
 
 </td>
 </tr>
@@ -171,7 +171,7 @@ Playful Python<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/software-dark.svg"><img src="assets/software-light.svg" width="76" alt=""></picture><br>
 **Software**
 
-`Python` `TypeScript` `React` `Next.js` `FastAPI` `Flask` `MongoDB` `Firebase` `Docker` `Linux` `Git`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-software-dark.svg"><img src="assets/tools-software-light.svg" width="100%" alt="Python, TypeScript, React, Next.js, FastAPI, Flask, MongoDB, Firebase, Docker, Linux, Git"></picture>
 
 </td>
 <td width="50%" valign="top">
@@ -179,7 +179,7 @@ Playful Python<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-dark.svg"><img src="assets/ai-light.svg" width="76" alt=""></picture><br>
 **AI**
 
-`TensorFlow` `TinyML` `CNN / LSTM` `RAG` `Vector embeddings` `AI agents`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-ai-dark.svg"><img src="assets/tools-ai-light.svg" width="100%" alt="TensorFlow, TinyML, CNN / LSTM, RAG, Embeddings, AI agents"></picture>
 
 </td>
 </tr>
