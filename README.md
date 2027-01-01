@@ -81,27 +81,115 @@ Risk alerts · GIS hotspots · multilingual advisories
 
 ## Experience
 
-| Role | Focus | Period |
-| :-- | :-- | :-- |
-| **Forward Deployed Engineer**<br>Tivor | End-of-line test platform for automotive electronics over CAN/CAN FD, LIN, SCPI and GigE Vision | 2026 to present |
-| **Embedded & Software Engineer Intern**<br>Rela Hospitals | ESP32-based, non-invasive blood-group prediction from fingerprints | 2026 |
-| **Industrial IoT Project Intern**<br>Ashok Leyland | ESP32-to-MQTT battery and GPS monitoring across a forklift fleet | 2025 to 2026 |
-| **RAG & Application Development Intern**<br>Playful Python | Retrieval-augmented assistant over a large document base | 2024 to 2025 |
+<table>
+<tr>
+<td width="34%" valign="top">
 
-## Certifications
+**Forward Deployed Engineer**<br>
+Tivor<br>
+<sub>Sep 2026 to present</sub>
 
-![Oracle University: Agentic AI Foundations](https://img.shields.io/badge/Oracle_University-Agentic_AI_Foundations-6d3fd4?style=flat-square&labelColor=24292f)
-![Infosys Springboard: VLSI Digital Design](https://img.shields.io/badge/Infosys_Springboard-VLSI_Digital_Design-6d3fd4?style=flat-square&labelColor=24292f)
-![IITM Pravartak: Electronics and Embedded Technology with IoT](https://img.shields.io/badge/IITM_Pravartak-Embedded_Technology_with_IoT-6d3fd4?style=flat-square&labelColor=24292f)
-![Yuva AI, MeitY: GenAI, LLMs, agents and RAG](https://img.shields.io/badge/Yuva_AI,_MeitY-GenAI,_LLMs,_Agents,_RAG-6d3fd4?style=flat-square&labelColor=24292f)
+</td>
+<td width="66%" valign="top">
+
+- Built and deployed **Manuf AI** in a working tool room, across a CNC lathe, a VMC and a wire EDM.
+- Designed the hardware abstraction layer for an automotive end-of-line test platform: CAN/CAN FD, LIN, SCPI, DAQ and GigE Vision.
+
+</td>
+</tr>
+<tr>
+<td width="34%" valign="top">
+
+**Embedded & Software Engineer Intern**<br>
+Rela Hospitals<br>
+<sub>Feb to Apr 2026</sub>
+
+</td>
+<td width="66%" valign="top">
+
+- Predicted all 8 ABO/Rh blood groups from a fingerprint with **94% accuracy in under 5 seconds**, using ESP32 capture and a CNN ensemble.
+- Patent application published.
+
+</td>
+</tr>
+<tr>
+<td width="34%" valign="top">
+
+**Industrial IoT Project Intern**<br>
+Ashok Leyland<br>
+<sub>Nov 2025 to Apr 2026</sub>
+
+</td>
+<td width="66%" valign="top">
+
+- Monitored battery health and GPS across **30+ forklifts** over ESP32 and MQTT.
+- Cut unplanned downtime by **40%** and manual inspection by **60%**; extended battery life by **20%**.
+
+</td>
+</tr>
+<tr>
+<td width="34%" valign="top">
+
+**RAG & Application Development Intern**<br>
+Playful Python<br>
+<sub>Dec 2024 to Jan 2025</sub>
+
+</td>
+<td width="66%" valign="top">
+
+- Built a production RAG assistant over **1,000+ documents**.
+- Raised retrieval precision by **35%** with chunk-aware indexing and query rewriting.
+
+</td>
+</tr>
+</table>
 
 ## Toolbox
 
-**Design and verification**<br>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/silicon-dark.svg"><img src="assets/silicon-light.svg" width="76" alt=""></picture><br>
+**Silicon**
+
 `SystemVerilog` `Verilog` `UVM` `cocotb` `SymbiYosys` `Yosys` `Verilator` `Cadence Genus` `Quartus` `SKY130`
 
-**Embedded**<br>
-`C` `C++` `ESP32` `CAN` `LIN` `KiCad`
+</td>
+<td width="50%" valign="top">
 
-**Software and AI**<br>
-`Python` `TypeScript` `React` `FastAPI` `Flask` `TensorFlow` `MongoDB` `Firebase` `Docker` `Linux` `Git`
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/embedded-dark.svg"><img src="assets/embedded-light.svg" width="76" alt=""></picture><br>
+**Embedded**
+
+`C` `C++` `ESP32` `CAN / CAN FD` `LIN` `I²C / SPI / UART` `MQTT` `LoRa` `KiCad`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/software-dark.svg"><img src="assets/software-light.svg" width="76" alt=""></picture><br>
+**Software**
+
+`Python` `TypeScript` `React` `Next.js` `FastAPI` `Flask` `MongoDB` `Firebase` `Docker` `Linux` `Git`
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-dark.svg"><img src="assets/ai-light.svg" width="76" alt=""></picture><br>
+**AI**
+
+`TensorFlow` `TinyML` `CNN / LSTM` `RAG` `Vector embeddings` `AI agents`
+
+</td>
+</tr>
+</table>
+
+## Certifications
+
+| Certification | Issued by | Area |
+| :-- | :-- | :-- |
+| **Agentic AI Foundations** | Oracle University | AI |
+| **GenAI, LLMs, AI Agents, RAG and Prompt Engineering** | Yuva AI, MeitY | AI |
+| **VLSI Digital Design: Chip Design and Verilog Programming** | Infosys Springboard | Silicon |
+| **Application-Driven Electronics & Embedded Technology with IoT** | IITM Pravartak | Embedded |
