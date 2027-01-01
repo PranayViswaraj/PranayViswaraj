@@ -59,7 +59,7 @@ UCIe-inspired die-to-die controller carrying AXI4 over a narrow, lossy link, wit
 </td>
 <td width="50%" valign="top">
 
-**[Restock](https://github.com/PranayViswaraj/restock)**
+**[Restock AI](https://github.com/PranayViswaraj/restock)**
 
 AI purchasing agent for small businesses. The AI proposes each order, and fixed code checks it before any money moves.
 
