@@ -12,7 +12,7 @@ ECE (VLSI Honors), SVCE Chennai · Chennai, India
 
 I build systems where hardware, software and AI meet, and I make every result provable. My foundation is RTL design in SystemVerilog, backed by golden models, constrained-random regressions, formal proofs and fault injection. At Tivor, I bring that same rigor to customer deployments of automotive test and embedded systems.
 
-**2** [published patents](https://github.com/PranayViswaraj/Patents-Published) &nbsp;·&nbsp; **10+** hackathon wins &nbsp;·&nbsp; **National finalist**, Smart India Hackathon 2025
+**2** [published patent applications](https://github.com/PranayViswaraj/Patents-Published) &nbsp;·&nbsp; **10+** hackathon wins &nbsp;·&nbsp; **National finalist**, Smart India Hackathon 2025
 
 ## Featured projects
 
@@ -24,7 +24,9 @@ I build systems where hardware, software and AI meet, and I make every result pr
 
 Takes a turned-part drawing to a checked FANUC 0i-TF program and a machined part. Fixed rules generate the G-code, never the AI.
 
-755 automated tests · 9 enforced safety rules
+795 automated tests · 9 enforced safety rules · [live demo](https://pranayviswaraj.github.io/SDEW-manuf-AI/)
+
+[![Tests status](https://github.com/PranayViswaraj/SDEW-manuf-AI/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/PranayViswaraj/SDEW-manuf-AI/actions/workflows/tests.yml)
 
 `TypeScript` `FANUC` `FOCAS`
 
@@ -63,7 +65,9 @@ UCIe-inspired die-to-die controller carrying AXI4 over a narrow, lossy link, wit
 
 AI purchasing agent for small businesses. The AI proposes each order, and fixed code checks it before any money moves.
 
-7 spending checks · tamper-evident audit log · PayPal sandbox
+52 automated tests · 7 spending checks · PayPal sandbox
+
+[![Tests status](https://github.com/PranayViswaraj/restock/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/PranayViswaraj/restock/actions/workflows/ci.yml)
 
 `JavaScript` `React` `Node.js` `LLM agents`
 
@@ -74,8 +78,7 @@ AI purchasing agent for small businesses. The AI proposes each order, and fixed 
 **More work**
 
 - **[AgroSmart (AgriOS)](https://github.com/PranayViswaraj/AgriOS-Sample)**: crop-health prototype with in-browser leaf diagnosis, a GIS case map and pest advice in English and Tamil.
-- **[RecoverAI](https://github.com/PranayViswaraj/RecoverAI)**: payment-recovery agent that acts only through bounded, auditable workflows.
-- **[PROTECT-R](https://github.com/PranayViswaraj/ProtectR-Intelligent-Safety-and-Emergency-Response-System)**: offline safety wearable on ESP32-S3 with TinyML audio, gesture and motion models.
+- **[PROTECT-R](https://github.com/PranayViswaraj/ProtectR-Intelligent-Safety-and-Emergency-Response-System)**: hand-built ESP32-S3 safety wearable prototype, designed to send alerts over LoRa or SMS without internet.
 - **[ARINC 429 Controller](https://github.com/PranayViswaraj/ARINC429)**: avionics bus RTL with a 270+ test fault-injection campaign.
 - **[Adaptive Cache](https://github.com/PranayViswaraj/Mini-Project---Cache-Memory-Management)**: configurable 1-16 KB cache with a runtime replacement-policy selector.
 
