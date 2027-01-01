@@ -1,11 +1,11 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Pranay V. Hardware, software and AI, built to be proven.">
+  <img src="assets/banner-light.svg" width="100%" alt="Pranay V. From silicon to software, with AI on top. Layers: silicon, embedded, software, AI.">
 </picture>
 </p>
 
-**Forward Deployed Engineer at Tivor** · RTL design and verification · Embedded systems · Edge AI<br>
+**Forward Deployed Engineer at Tivor** · VLSI · Embedded systems · AI software<br>
 ECE (VLSI Honors), SVCE Chennai · Chennai, India
 
 [Portfolio](https://pranayviswaraj.github.io) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/pranayviswaraju/) &nbsp;·&nbsp; [Email](mailto:vpranay2005@gmail.com)
@@ -37,6 +37,8 @@ Synthesizable 16-lane compute unit with up to 8 wavefronts, LRR/GTO scheduling a
 
 200/200 random seeds · bit-exact golden model
 
+[![Regression status](https://github.com/PranayViswaraj/simt-gpu-core/actions/workflows/regress.yml/badge.svg?branch=main)](https://github.com/PranayViswaraj/simt-gpu-core/actions/workflows/regress.yml)
+
 `SystemVerilog` `Python`
 
 </td>
@@ -49,6 +51,8 @@ Synthesizable 16-lane compute unit with up to 8 wavefronts, LRR/GTO scheduling a
 UCIe-inspired die-to-die controller carrying AXI4 over a narrow, lossy link, with Go-Back-N retry and credit flow control.
 
 44/44 tests · 100% coverage · formal proofs
+
+[![CI status](https://github.com/PranayViswaraj/D2D-Link/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/PranayViswaraj/D2D-Link/actions/workflows/ci.yml)
 
 `SystemVerilog` `pyuvm` `SymbiYosys` `SKY130`
 
@@ -83,6 +87,13 @@ Risk alerts · GIS hotspots · multilingual advisories
 | **Embedded & Software Engineer Intern**<br>Rela Hospitals | ESP32-based, non-invasive blood-group prediction from fingerprints | 2026 |
 | **Industrial IoT Project Intern**<br>Ashok Leyland | ESP32-to-MQTT battery and GPS monitoring across a forklift fleet | 2025 to 2026 |
 | **RAG & Application Development Intern**<br>Playful Python | Retrieval-augmented assistant over a large document base | 2024 to 2025 |
+
+## Certifications
+
+![Oracle University: Agentic AI Foundations](https://img.shields.io/badge/Oracle_University-Agentic_AI_Foundations-6d3fd4?style=flat-square&labelColor=24292f)
+![Infosys Springboard: VLSI Digital Design](https://img.shields.io/badge/Infosys_Springboard-VLSI_Digital_Design-6d3fd4?style=flat-square&labelColor=24292f)
+![IITM Pravartak: Electronics and Embedded Technology with IoT](https://img.shields.io/badge/IITM_Pravartak-Embedded_Technology_with_IoT-6d3fd4?style=flat-square&labelColor=24292f)
+![Yuva AI, MeitY: GenAI, LLMs, agents and RAG](https://img.shields.io/badge/Yuva_AI,_MeitY-GenAI,_LLMs,_Agents,_RAG-6d3fd4?style=flat-square&labelColor=24292f)
 
 ## Toolbox
 
