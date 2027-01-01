@@ -1,22 +1,18 @@
-# Hi, I'm Pranay V 👋
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Pranay V. Hardware, software and AI, built to be proven.">
+</picture>
+</p>
 
-**Forward Deployed Engineer at Tivor** · RTL design & verification · Embedded systems · Edge AI
+**Forward Deployed Engineer at Tivor** · RTL design and verification · Embedded systems · Edge AI<br>
+ECE (VLSI Honors), SVCE Chennai · Chennai, India
 
-🎓 ECE (VLSI Honors), SVCE Chennai · 📍 Chennai, India
+[Portfolio](https://pranayviswaraj.github.io) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/pranayviswaraju/) &nbsp;·&nbsp; [Email](mailto:vpranay2005@gmail.com)
 
-[🌐 Portfolio](https://pranayviswaraj.github.io) · [💼 LinkedIn](https://www.linkedin.com/in/pranayviswaraju/) · [📧 Email](mailto:vpranay2005@gmail.com)
+I build systems where hardware, software and AI meet, and I make every result provable. My foundation is RTL design in SystemVerilog, backed by golden models, constrained-random regressions, formal proofs and fault injection. At Tivor, I bring that same rigor to customer deployments of automotive test and embedded systems.
 
----
-
-## 🧭 About
-
-I build systems where hardware, software and AI meet, and I make every result provable. My foundation is RTL design in SystemVerilog, backed by golden models, constrained-random regressions, formal proofs and fault injection. At Tivor, I bring that same rigor to customer deployments of automotive test and embedded systems, and I apply it just as readily to industrial AI and agri-tech software.
-
-## 🏆 Recognition
-
-- 📜 Two patents published (Indian Patent Office Journal 24/2026)
-- 🥇 Smart India Hackathon 2025, national finalist
-- 🚀 10+ hackathon wins
+**2** [published patents](https://github.com/PranayViswaraj/Patents-Published) &nbsp;·&nbsp; **10+** hackathon wins &nbsp;·&nbsp; **National finalist**, Smart India Hackathon 2025
 
 ## ⭐ Featured Projects
 

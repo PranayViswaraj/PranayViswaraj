@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" role="img" aria-labelledby="t">
+<title id="t">Pranay V. Hardware, software and AI, built to be proven.</title>
+<rect x=".5" y=".5" width="959" height="239" rx="12" fill="#0d1117" stroke="#30363d"/>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="44" y="116" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#f0f6fc">Pranay V</text>
+<text x="46" y="156" font-size="22" fill="#9198a1">Hardware, software and AI,</text>
+<text x="46" y="185" font-size="22" fill="#a78bfa" font-weight="600">built to be proven.</text>
+</g>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"><path d="M640 48V194" stroke="#1c2129"/><path d="M680 48V194" stroke="#1c2129"/><path d="M720 48V194" stroke="#1c2129"/><path d="M760 48V194" stroke="#1c2129"/><path d="M800 48V194" stroke="#1c2129"/><path d="M840 48V194" stroke="#1c2129"/><path d="M880 48V194" stroke="#1c2129"/><path d="M920 48V194" stroke="#1c2129"/><text x="626" y="69" text-anchor="end" font-size="12" fill="#9198a1">clk</text><text x="626" y="107" text-anchor="end" font-size="12" fill="#9198a1">valid</text><text x="626" y="145" text-anchor="end" font-size="12" fill="#9198a1">data</text><text x="626" y="183" text-anchor="end" font-size="12" fill="#9198a1">ready</text>
+<path d="M640 54V54H660V76H680V54H700V76H720V54H740V76H760V54H780V76H800V54H820V76H840V54H860V76H880V54H900V76H920" fill="none" stroke="#484f58" stroke-width="1.5"/>
+<path d="M640 114V114H680V92H720V92H760V92H800V92H840V92H880V114H920" fill="none" stroke="#a78bfa" stroke-width="2"/>
+<path d="M640 141.0L645 129H675L680 141.0L675 153H645Z" fill="none" stroke="#484f58" stroke-width="1.5"/><text x="660.0" y="145.0" text-anchor="middle" font-size="11" fill="#9198a1">IDLE</text><path d="M680 141.0L685 129H755L760 141.0L755 153H685Z" fill="#1b1730" stroke="#a78bfa" stroke-width="1.5"/><text x="720.0" y="145.0" text-anchor="middle" font-size="11" fill="#f0f6fc">RTL</text><path d="M760 141.0L765 129H835L840 141.0L835 153H765Z" fill="#1b1730" stroke="#a78bfa" stroke-width="1.5"/><text x="800.0" y="145.0" text-anchor="middle" font-size="11" fill="#f0f6fc">EMBEDDED</text><path d="M840 141.0L845 129H875L880 141.0L875 153H845Z" fill="#1b1730" stroke="#a78bfa" stroke-width="1.5"/><text x="860.0" y="145.0" text-anchor="middle" font-size="11" fill="#f0f6fc">AI</text><path d="M880 141.0L885 129H915L920 141.0L915 153H885Z" fill="none" stroke="#484f58" stroke-width="1.5"/><text x="900.0" y="145.0" text-anchor="middle" font-size="11" fill="#9198a1">IDLE</text>
+<path d="M640 168V168H680V168H720V168H760V168H800V168H840V168H880V168H920" fill="none" stroke="#484f58" stroke-width="1.5"/>
+</g></svg>
