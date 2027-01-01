@@ -59,13 +59,13 @@ UCIe-inspired die-to-die controller carrying AXI4 over a narrow, lossy link, wit
 </td>
 <td width="50%" valign="top">
 
-**[AgroSmart (AgriOS)](https://github.com/PranayViswaraj/AgriOS-Sample)**
+**[Restock](https://github.com/PranayViswaraj/restock)**
 
-Crop-health platform that detects diseases and pests from images, trap data, weather and field history.
+AI purchasing agent for small businesses. The AI proposes each order, and fixed code checks it before any money moves.
 
-Risk alerts · GIS hotspots · multilingual advisories
+7 spending checks · tamper-evident audit log · PayPal sandbox
 
-`Computer vision` `GIS` `Agri-tech`
+`JavaScript` `React` `Node.js` `LLM agents`
 
 </td>
 </tr>
@@ -73,7 +73,7 @@ Risk alerts · GIS hotspots · multilingual advisories
 
 **More work**
 
-- **[Restock](https://github.com/PranayViswaraj/restock)**: trust layer for agentic commerce. AI proposes purchases, deterministic code guards the money.
+- **[AgroSmart (AgriOS)](https://github.com/PranayViswaraj/AgriOS-Sample)**: crop-health prototype with in-browser leaf diagnosis, a GIS case map and pest advice in English and Tamil.
 - **[RecoverAI](https://github.com/PranayViswaraj/RecoverAI)**: payment-recovery agent that acts only through bounded, auditable workflows.
 - **[PROTECT-R](https://github.com/PranayViswaraj/ProtectR-Intelligent-Safety-and-Emergency-Response-System)**: offline safety wearable on ESP32-S3 with TinyML audio, gesture and motion models.
 - **[ARINC 429 Controller](https://github.com/PranayViswaraj/ARINC429)**: avionics bus RTL with a 270+ test fault-injection campaign.
