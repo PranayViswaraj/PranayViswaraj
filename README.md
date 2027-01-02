@@ -20,13 +20,11 @@ I build systems where hardware, software and AI meet, and I make every result pr
 <tr>
 <td width="50%" valign="top">
 
-**[Manuf AI](https://github.com/PranayViswaraj/SDEW-manuf-AI)**
+**[Manuf AI](https://github.com/PranayViswaraj/Manuf-AI)**
 
 Takes a turned-part drawing to a checked FANUC 0i-TF program and a machined part. Fixed rules generate the G-code, never the AI.
 
-795 automated tests · 9 enforced safety rules · [live demo](https://pranayviswaraj.github.io/SDEW-manuf-AI/)
-
-[![Tests status](https://github.com/PranayViswaraj/SDEW-manuf-AI/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/PranayViswaraj/SDEW-manuf-AI/actions/workflows/tests.yml)
+795 automated tests · 9 enforced safety rules · [see it in action](https://github.com/PranayViswaraj/Manuf-AI#how-it-works)
 
 `TypeScript` `FANUC` `FOCAS`
 
