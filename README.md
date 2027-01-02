@@ -22,11 +22,11 @@ I build systems where hardware, software and AI meet, and I make every result pr
 
 **[Manuf AI](https://github.com/PranayViswaraj/Manuf-AI)**
 
-Takes a turned-part drawing to a checked FANUC 0i-TF program and a machined part. Fixed rules generate the G-code, never the AI.
+Tool room software for lathe, VMC and wire cut: from a drawing or 3D model to a machine program, then an inspection report. Fixed rules write the G-code, never the AI.
 
-795 automated tests · 9 enforced safety rules · [see it in action](https://github.com/PranayViswaraj/Manuf-AI#how-it-works)
+About 1,400 automated tests · [see it in action](https://github.com/PranayViswaraj/Manuf-AI#what-it-covers)
 
-`TypeScript` `FANUC` `FOCAS`
+`Python` `TypeScript` `OpenCascade` `three.js`
 
 </td>
 <td width="50%" valign="top">
